@@ -1,15 +1,15 @@
-﻿<div align="center">
+<div align="center">
 
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · omshivsharan</sub></p>
+<p><sub>ENGINEERING PROFILE · omshivsharan</sub></p>
 <h1>OM SHIVSHARAN</h1>
-<h2>Backend or systems engineer</h2>
-<p>CS Engineering Student<br />Aspiring SDE<br />Passionate about DSA, Web Dev (React + TypeScript), and Data Science<br />Exploring ML &amp; DL |Building project</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Pune</sub></p>
-<p><a href="https://github.com/omshivsharan">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/omshivsharan7">X</a></p>
+<h2>AI Engineer | Backend Developer</h2>
+<p>Final-Year Computer Engineering Student<br />Aspiring AI Engineer &amp; AI Application Developer<br />Passionate about Python, C++, Backend Development and DSA<br />Building with LLMs, RAG, AI Agents &amp; Machine Learning</p>
+<p><strong>● Building and sharing practical projects in public</strong></p>
+<p><sub>Based in Pune, India · Open to Full-Time Opportunities</sub></p>
+<p><a href="https://github.com/OMSHIVSHARAN">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/om-shiv-shivsharan/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://x.com/omshivsharan7">X</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/183524622?v=4" width="180" alt="OM SHIVSHARAN GitHub avatar" />
@@ -22,9 +22,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Python · Jupyter Notebook · C</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>AI Engineer · AI Application Developer · Backend Developer · Python · C++</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>13 repositories · 6 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>476 contributions · 111 active days</p></td>
+<td width="33%" valign="top"><h3>Engineering focus</h3><p>LLM Applications · RAG Pipelines · REST APIs · Machine Learning · Problem Solving</p></td>
 </tr>
 </table>
 
@@ -58,8 +58,8 @@
 </td>
 <td width="42%" valign="top">
 <h3><a href="https://github.com/OMSHIVSHARAN/Ask-Om">Ask-Om</a></h3>
-<p>An AI-powered interactive portfolio</p>
-<p><sub>Python · ⭐ 1 · 🍴 0</sub></p>
+<p>AI-powered interactive portfolio with conversational AI, structured responses and streaming API capabilities.</p>
+<p><sub>Python · FastAPI · Groq · Pydantic · React</sub></p>
 <p><a href="https://github.com/OMSHIVSHARAN/Ask-Om">Read the repository →</a></p>
 </td>
 </tr>
@@ -67,9 +67,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/OMSHIVSHARAN/AI-Resume-Screening">AI-Resume-Screening</a></h3><p>AI-powered resume–job description (JD) matcher built with Python, Pydantic, and Groq.</p><p><sub>Python · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/OMSHIVSHARAN/LeetCode-Solutions">LeetCode-Solutions</a></h3><p>A collection of my solutions to LeetCode problems, organized by difficulty and topic. This repository documents my journey of mastering Data Struc</p><p><sub>C++ · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/OMSHIVSHARAN/ML-DL-Journey">ML-DL-Journey</a></h3><p>My personal ML &amp; DL practice repo — hands-on notebooks, mini-projects, and deep learning experiments.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/OMSHIVSHARAN/AI-Resume-Screening">AI-Resume-Screening</a></h3><p>AI-powered resume and job description matcher using Python, Pydantic and Groq for structured information extraction and matching.</p><p><sub>Python · Pydantic · Groq</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/OMSHIVSHARAN/LeetCode-Solutions">LeetCode-Solutions</a></h3><p>A collection of solutions to coding problems covering data structures, algorithms and problem-solving patterns.</p><p><sub>C++ · DSA · Algorithms</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/OMSHIVSHARAN/ML-DL-Journey">ML-DL-Journey</a></h3><p>Hands-on machine learning and deep learning practice through notebooks, mini-projects and practical experiments.</p><p><sub>Python · Machine Learning · Deep Learning</sub></p></td>
 </tr>
 </table>
 
@@ -84,13 +84,20 @@
 
 <table width="100%">
 <tr>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>89% of public code</sub></td>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>7% of the public code</sub></td>
-<td width="20%" align="center"><strong>C</strong><br /><sub>1% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>1% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>AI &amp; Backend</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>DSA &amp; Algorithms</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>Frontend Development</sub></td>
+<td width="20%" align="center"><strong>SQL</strong><br /><sub>Database Management</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>Web Development</sub></td>
 </tr>
 </table>
+
+<p align="center">
+<strong>AI / ML:</strong> LLMs · RAG · AI Agents · Prompt Engineering · Scikit-learn · Pandas · NumPy<br />
+<strong>Backend:</strong> FastAPI · REST APIs · Pydantic · PostgreSQL · Docker<br />
+<strong>Frontend:</strong> React · TypeScript · HTML · CSS<br />
+<strong>Tools &amp; Cloud:</strong> Git · GitHub · VS Code · AWS
+</p>
 
 <h2>Consistency signal</h2>
 
@@ -105,9 +112,9 @@
 
 <table width="100%">
 <tr>
-<td width="62%" valign="middle"><h2>Let's talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/omshivsharan">GitHub</a><br /><a href="https://x.com/omshivsharan7">X</a></td>
+<td width="62%" valign="middle"><h2>Let's talk about the next build</h2><p>Interested in AI engineering, backend development and building reliable products with practical applications of LLMs and machine learning.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/OMSHIVSHARAN">GitHub</a><br /><a href="https://www.linkedin.com/in/om-shiv-shivsharan/">LinkedIn</a><br /><a href="https://x.com/omshivsharan7">X</a></td>
 </tr>
 </table>
 
-<p align="center"><sub>OM SHIVSHARAN · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>OM SHIVSHARAN · Building practical engineering solutions</sub></p>
